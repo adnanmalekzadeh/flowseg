@@ -6,7 +6,7 @@ FlowSeg discovers how your workloads actually talk to each other — using the f
 
 No agents. No TAPs. No new enforcement points. Just your logs, a dependency map, and a policy you can defend.
 
-> **Status:** Design stage. This repository currently contains the project design and MVP specification. Contributions and feedback on the design are welcome.
+> **Status:** Phase 1 MVP in progress. The ASA/FTD syslog parser, generic CSV importer, flow aggregation, and dependency-graph export (JSON + Graphviz DOT) are **implemented and tested** — see Quick Start below. Clustering, the web UI, and ACI policy export are still at design stage ([DESIGN.md](DESIGN.md)).
 
 ---
 
@@ -32,6 +32,34 @@ Meanwhile, the ground truth is already sitting in your firewalls. Every Cisco FT
    - **Group-Based Policy:** endpoint groupings and allowed-flow matrices for GBP-based fabrics.
 
 Every generated rule traces back to observed flows. If FlowSeg suggests a contract, it can show you the log evidence behind it.
+
+## Quick Start
+
+Requires Python 3.10+. No third-party dependencies — standard library only.
+
+```bash
+# Parse the bundled ASA syslog sample and build the dependency graph
+python3 -m flowseg --input examples/sample_asa.log --format asa --out graph.json
+
+# Same, from a generic CSV flow export
+python3 -m flowseg --input examples/sample_flows.csv --format csv --out graph.json
+
+# Suppress one-off noise: keep only flows seen at least 3 times
+python3 -m flowseg --input examples/sample_asa.log --format asa --min-hits 3
+
+# Run the test suite
+python3 -m unittest discover -s tests
+```
+
+Each run writes the graph JSON to `--out` (default `graph.json`) and a Graphviz
+DOT file next to it (same basename, `.dot` extension), and prints a summary:
+records parsed, lines skipped, aggregated flows, unique hosts, top talkers.
+
+The ASA parser covers built/teardown connection events (302013/302015/302014/
+302016 — teardowns are merged into their built event, so connections are never
+double-counted) and denied traffic (106023, 106100). Lines that match nothing
+are counted as skipped, never fatal. The CSV importer expects a header row with
+`timestamp,src_ip,src_port,dst_ip,dst_port,protocol,action,bytes` in any order.
 
 ## Features (MVP)
 
@@ -99,7 +127,7 @@ See [DESIGN.md](DESIGN.md) for the full MVP technical design: data model, aggreg
 
 ## Roadmap
 
-- **Phase 1 (MVP):** FTD/ASA syslog + CSV ingestion, aggregation, dependency graph UI, workload clustering, ACI export
+- **Phase 1 (MVP):** FTD/ASA syslog + CSV ingestion ✅, aggregation ✅, dependency graph export (JSON/DOT) ✅ — dependency graph UI, workload clustering, and ACI export in progress
 - **Phase 2:** Palo Alto and Fortinet log support, GBP export, asset-inventory enrichment, saved projects
 - **Phase 3:** Live syslog collector, traffic baselining ("new flow" detection over time), scheduled re-discovery and policy drift reports
 
