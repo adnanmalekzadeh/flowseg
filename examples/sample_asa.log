@@ -1,0 +1,41 @@
+Dec  3 09:01:07 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100001 for users:10.10.1.11/51000 (10.10.1.11/51000) to servers:10.10.11.21/443 (10.10.11.21/443)
+Dec  3 09:02:14 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100002 for users:10.10.1.12/51137 (10.10.1.12/51137) to servers:10.10.11.21/443 (10.10.11.21/443)
+Dec  3 09:03:21 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100003 for users:10.10.1.11/51274 (10.10.1.11/51274) to servers:10.10.11.22/443 (10.10.11.22/443)
+Dec  3 09:04:28 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100004 for users:10.10.1.13/51411 (10.10.1.13/51411) to servers:10.10.11.22/443 (10.10.11.22/443)
+Dec  3 09:05:35 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100005 for users:10.10.1.12/51548 (10.10.1.12/51548) to servers:10.10.11.22/443 (10.10.11.22/443)
+Dec  3 09:06:42 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100006 for users:10.10.1.11/51685 (10.10.1.11/51685) to servers:10.10.11.21/443 (10.10.11.21/443)
+Dec  3 09:07:49 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100007 for users:10.10.1.13/51822 (10.10.1.13/51822) to servers:10.10.11.21/443 (10.10.11.21/443)
+Dec  3 09:08:56 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100008 for users:10.10.1.12/51959 (10.10.1.12/51959) to servers:10.10.11.21/443 (10.10.11.21/443)
+Dec  3 09:09:03 FW-DC-01 %ASA-6-302014: Teardown TCP connection 100001 for users:10.10.1.11/51000 to servers:10.10.11.21/443 duration 0:03:11 bytes 105001 TCP FINs
+Dec  3 09:10:10 FW-DC-01 %ASA-6-302014: Teardown TCP connection 100002 for users:10.10.1.12/51137 to servers:10.10.11.21/443 duration 0:04:12 bytes 105002 TCP FINs
+Dec  3 09:11:17 FW-DC-01 %ASA-6-302014: Teardown TCP connection 100003 for users:10.10.1.11/51274 to servers:10.10.11.22/443 duration 0:05:13 bytes 105003 TCP FINs
+Dec  3 09:12:24 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100009 for servers:10.10.11.21/40000 (10.10.11.21/40000) to servers:10.10.12.31/8443 (10.10.12.31/8443)
+Dec  3 09:13:31 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100010 for servers:10.10.11.22/40211 (10.10.11.22/40211) to servers:10.10.12.31/8443 (10.10.12.31/8443)
+Dec  3 09:14:38 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100011 for servers:10.10.11.21/40422 (10.10.11.21/40422) to servers:10.10.12.32/8443 (10.10.12.32/8443)
+Dec  3 09:15:45 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100012 for servers:10.10.11.22/40633 (10.10.11.22/40633) to servers:10.10.12.32/8443 (10.10.12.32/8443)
+Dec  3 09:16:52 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100013 for servers:10.10.11.21/40844 (10.10.11.21/40844) to servers:10.10.12.31/8443 (10.10.12.31/8443)
+Dec  3 09:17:59 FW-DC-01 %ASA-6-302014: Teardown TCP connection 100009 for servers:10.10.11.21/40000 to servers:10.10.12.31/8443 duration 0:02:19 bytes 250009 TCP FINs
+Dec  3 09:18:06 FW-DC-01 %ASA-6-302014: Teardown TCP connection 100010 for servers:10.10.11.22/40211 to servers:10.10.12.31/8443 duration 0:03:20 bytes 250010 TCP FINs
+Dec  3 09:19:13 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100014 for servers:10.10.12.31/48000 (10.10.12.31/48000) to servers:10.10.13.41/1433 (10.10.13.41/1433)
+Dec  3 09:20:20 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100015 for servers:10.10.12.32/48100 (10.10.12.32/48100) to servers:10.10.13.41/1433 (10.10.13.41/1433)
+Dec  3 09:21:27 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100016 for servers:10.10.12.31/48200 (10.10.12.31/48200) to servers:10.10.13.42/5432 (10.10.13.42/5432)
+Dec  3 09:22:34 FW-DC-01 %ASA-6-302014: Teardown TCP connection 100014 for servers:10.10.12.31/48000 to servers:10.10.13.41/1433 duration 0:07:24 bytes 1520000 TCP FINs
+Dec  3 09:23:41 FW-DC-01 %ASA-6-302014: Teardown TCP connection 100016 for servers:10.10.12.31/48200 to servers:10.10.13.42/5432 duration 0:09:26 bytes 640000 TCP FINs
+Dec  3 09:24:48 FW-DC-01 %ASA-6-302015: Built inbound UDP connection 100017 for servers:10.10.11.21/53000 (10.10.11.21/53000) to servers:10.10.10.53/53 (10.10.10.53/53)
+Dec  3 09:25:55 FW-DC-01 %ASA-6-302016: Teardown UDP connection 100017 for servers:10.10.11.21/53000 to servers:10.10.10.53/53 duration 0:01:27 bytes 412 UDP connection
+Dec  3 09:26:02 FW-DC-01 %ASA-6-302015: Built inbound UDP connection 100018 for servers:10.10.12.31/53091 (10.10.12.31/53091) to servers:10.10.10.53/53 (10.10.10.53/53)
+Dec  3 09:27:09 FW-DC-01 %ASA-6-302016: Teardown UDP connection 100018 for servers:10.10.12.31/53091 to servers:10.10.10.53/53 duration 0:02:28 bytes 412 UDP connection
+Dec  3 09:28:16 FW-DC-01 %ASA-6-302015: Built inbound UDP connection 100019 for servers:10.10.13.41/53182 (10.10.13.41/53182) to servers:10.10.10.53/53 (10.10.10.53/53)
+Dec  3 09:29:23 FW-DC-01 %ASA-6-302015: Built inbound UDP connection 100020 for servers:10.10.11.22/53273 (10.10.11.22/53273) to servers:10.10.10.53/53 (10.10.10.53/53)
+Dec  3 09:30:30 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100021 for servers:10.10.11.21/49100 (10.10.11.21/49100) to servers:10.10.10.10/636 (10.10.10.10/636)
+Dec  3 09:31:37 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100022 for servers:10.10.12.31/49200 (10.10.12.31/49200) to servers:10.10.10.10/389 (10.10.10.10/389)
+Dec  3 09:32:44 FW-DC-01 %ASA-6-302013: Built inbound TCP connection 100023 for servers:10.10.12.32/49300 (10.10.12.32/49300) to servers:10.10.10.10/636 (10.10.10.10/636)
+Dec  3 09:33:51 FW-DC-01 %ASA-6-302015: Built inbound UDP connection 100024 for servers:10.10.11.21/123 (10.10.11.21/123) to servers:10.10.10.123/123 (10.10.10.123/123)
+Dec  3 09:34:58 FW-DC-01 %ASA-6-302015: Built inbound UDP connection 100025 for servers:10.10.13.41/123 (10.10.13.41/123) to servers:10.10.10.123/123 (10.10.10.123/123)
+Dec  3 09:35:05 FW-DC-01 %ASA-4-106023: Deny tcp src users:10.10.11.21/51500 dst servers:10.10.13.41/1433 by access-group "ACL_IN" [0x0, 0x0]
+Dec  3 09:36:12 FW-DC-01 %ASA-4-106023: Deny tcp src users:10.10.1.12/51600 dst servers:10.10.13.41/1433 by access-group "ACL_IN" [0x0, 0x0]
+Dec  3 09:37:19 FW-DC-01 %ASA-6-106100: access-list ACL_OUT denied tcp outside/203.0.113.66(44001) -> servers/10.10.11.21(22) hit-cnt 1 first hit [0x8a2f, 0x0]
+Dec  3 09:38:26 FW-DC-01 %ASA-6-106100: access-list ACL_OUT denied tcp outside/203.0.113.66(44002) -> servers/10.10.11.21(3389) hit-cnt 1 first hit [0x8a2f, 0x0]
+Dec  3 09:39:33 FW-DC-01 %ASA-6-106100: access-list ACL_OUT denied tcp outside/203.0.113.66(44003) -> servers/10.10.11.22(23) hit-cnt 1 first hit [0x8a2f, 0x0]
+Dec  3 09:40:40 FW-DC-01 %ASA-6-106012: Deny IP due to Land Attack from 203.0.113.66 to 203.0.113.66
+Dec  3 09:41:47 FW-DC-01 %ASA-5-111008: User 'admin' executed the 'logging trap 6' command
